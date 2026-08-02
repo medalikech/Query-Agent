@@ -12,9 +12,6 @@ This build uses:
 - **Streamlit** for a chat-like web UI, with CSV export on every result
 - **JSONL query logging** for auditing every question/SQL/outcome
 
-> **Status:** this version has been built, debugged, and tested end-to-end on Windows against a
-> live MySQL database. Every fix below reflects a real issue hit and resolved during setup —
-> keep this doc updated as you make further changes.
 
 ---
 
