@@ -1,0 +1,2 @@
+{"timestamp": "2026-07-26T17:40:09.356568+00:00", "question": "give me the first 5 rows in order table", "sql": "SELECT `id`, `customer_id`, `amount`, `order_date`\nFROM `orders`\nORDER BY `id`\nLIMIT 5;", "row_count": 4, "duration_seconds": 18.532, "success": true, "error": null}
+{"timestamp": "2026-07-26T17:40:36.933386+00:00", "question": "give me the first 5 rows in customer table", "sql": "SELECT `id`, `name`, `country` FROM customers LIMIT 5;", "row_count": 3, "duration_seconds": 6.338, "success": true, "error": null}
